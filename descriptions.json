@@ -1,0 +1,112 @@
+[
+  {
+    "id": "query_1",
+    "query_file": "queries/query_1.sql",
+    "descriptions": [
+      "Find the top 5 artists by the number of albums they have released.",
+      "Which artists have the most albums?",
+      "Top artists by album count",
+      "List of music artists with the highest number of albums."
+    ]
+  },
+  {
+    "id": "query_2",
+    "query_file": "queries/query_2.sql",
+    "descriptions": [
+      "Find the top 5 customers who have spent the most on purchases (highest total sales).",
+      "Which customers spent the most money?",
+      "Top customers by total sales",
+      "Who are the highest spending clients?"
+    ]
+  },
+  {
+    "id": "query_3",
+    "query_file": "queries/query_3.sql",
+    "descriptions": [
+      "What are the top 5 most popular music genres based on the number of tracks sold?",
+      "Which music genres are the most popular?",
+      "Top selling genres of music",
+      "Most popular music categories by sales"
+    ]
+  },
+  {
+    "id": "query_4",
+    "query_file": "queries/query_4.sql",
+    "descriptions": [
+      "Which tracks have generated the most revenue? List the top 5 tracks.",
+      "Top tracks by revenue",
+      "Which songs made the most money?",
+      "Best selling tracks by sales revenue"
+    ]
+  },
+  {
+    "id": "query_5",
+    "query_file": "queries/query_5.sql",
+    "descriptions": [
+      "What is the total sales amount and number of invoices by billing country?",
+      "Which countries have the highest sales?",
+      "Total sales revenue per country",
+      "Sales distribution by billing country"
+    ]
+  },
+  {
+    "id": "query_6",
+    "query_file": "queries/query_6.sql",
+    "descriptions": [
+      "Find all employees who report to another employee, detailing subordinates and their direct managers.",
+      "Who reports to whom in the company?",
+      "Employee reporting hierarchy and management structure",
+      "Show employees and their managers"
+    ]
+  },
+  {
+    "id": "query_7",
+    "query_file": "queries/query_7.sql",
+    "descriptions": [
+      "List the top 10 albums by the number of Rock tracks they contain.",
+      "Which albums have the most rock songs?",
+      "Top albums with rock genre tracks",
+      "Albums with the highest count of rock music tracks"
+    ]
+  },
+  {
+    "id": "query_8",
+    "query_file": "queries/query_8.sql",
+    "descriptions": [
+      "How many invoices were billed in each year, and what is the total annual sales amount?",
+      "Sales history and revenue by year",
+      "How many sales did we make per year?",
+      "Annual sales performance and invoice count"
+    ]
+  },
+  {
+    "id": "query_9",
+    "query_file": "queries/query_9.sql",
+    "descriptions": [
+      "List the top employees by the total sales they supported (sales rep customer support).",
+      "Which support representatives generated the most sales?",
+      "Top support agents by sales volume",
+      "Employee support rep performance by total sales supported"
+    ]
+  },
+  {
+    "id": "query_10",
+    "query_file": "queries/query_10.sql",
+    "descriptions": [
+      "Find the top 10 longest tracks that exceed the average length of all tracks.",
+      "Which tracks are longer than average?",
+      "Top 10 longest songs in the database",
+      "Tracks exceeding average duration"
+    ]
+  },
+  {
+    "id": "query_11",
+    "query_file": "queries/query_11.sql",
+    "descriptions": [
+      "What is the distribution of media types? Find the number of tracks per media type.",
+      "What types of media format do we have and how many tracks for each?",
+      "Track count and percentage per media type",
+      "Media types distribution in the music store"
+    ]
+  }
+]

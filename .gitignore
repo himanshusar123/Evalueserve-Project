@@ -1,0 +1,13 @@
+# Local environment variables
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Local Database (downloaded dynamically)
+db/
+
+# Generated embeddings (regenerated on the fly)
+embeddings.pkl
+*.pkl
